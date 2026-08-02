@@ -13,8 +13,6 @@ A comprehensive and scalable **University Management System** designed to stream
 6. [Project Structure](#project-structure)
 7. [Getting Started](#getting-started)
 8. [API Overview](#api-overview)
-9. [Future Enhancements](#future-enhancements)
-10. [License](#license)
 
 ---
 
@@ -145,18 +143,7 @@ The backend exposes a comprehensive RESTful API. Below are a few general endpoin
 - `GET /api/courses` - Retrieve the course catalog.
 - `GET /api/attributes` - Fetch dynamically defined attributes for form rendering.
 
-*(Note: Detailed API documentation can be accessed via Swagger/OpenAPI once the backend is running, if configured).*
 
----
-
-## 🔮 Future Enhancements
-
-- **Authentication & Authorization:** Implementation of Spring Security and JWT for robust role-based access control (Admin, Faculty, Student).
-- **Payment Gateway Integration:** For handling tuition fee payments securely.
-- **Real-time Notifications:** WebSockets integration for instant updates regarding schedules and grades.
-- **Dockerization:** Containerizing both the frontend and backend for seamless deployment.
-
----
 
 ## 📄 License
 
